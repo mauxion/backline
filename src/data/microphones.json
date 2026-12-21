@@ -2,7 +2,7 @@
   {
     "name": "Shure Beta 58A (wired)",
     "category": "мікрофони",
-    "price": 10,
+    "price": 5,
     "comment": "Вокальний дротовий. Кабель/стійка — за домовленістю",
     "amount": 2
   },
@@ -15,52 +15,52 @@
   {
     "name": "Комплект мікрофонів для барабанів",
     "category": "мікрофони",
-    "price": 20,
+    "price": 10,
     "comment": "Бочка/малий/томи/овер-хеди. Склад комплекту узгоджується."
   },
   {
     "name": "shure sm57",
     "category": "мікрофони",
-    "price": 10,
+    "price": 5,
     "comment": "Вокал\\барабани"
   },
   {
     "name": "shure Beta52a",
     "category": "мікрофони",
-    "price": 10,
+    "price": 5,
     "comment": "Бас барабан\\басовий комбік"
   },
   {
     "name": "AKG D112",
     "category": "мікрофони",
-    "price": 10,
+    "price": 5,
     "comment": "Бас барабан\\басовий комбік"
   },
   {
     "name": "sennheiser e604",
     "category": "мікрофони",
-    "price": 10,
+    "price": 5,
     "comment": "том\\малий барабан",
     "amount": 6
   },
   {
     "name": "AKG c1000s",
     "category": "мікрофони",
-    "price": 10,
+    "price": 5,
     "comment": "оверхед",
     "amount": 2
   },
   {
     "name": "Shure SM81",
     "category": "мікрофони",
-    "price": 20,
+    "price": 10,
     "comment": "оверхед",
     "amount": 2
   },
   {
     "name": "Rode NT1A",
     "category": "мікрофони",
-    "price": 10,
+    "price": 7,
     "comment": "Конденсаторний мікрофон для студійного запису вокалу",
     "amount": 2
   },
