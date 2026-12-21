@@ -8,7 +8,7 @@
   {
     "name": "Behringer X32 Rack",
     "category": "мікшерний пульт",
-    "price": 50,
+    "price": 30,
     "comment": "Проф. рековий пульт/стейджбокс. Більше можливостей по міксам/шинам."
   },
   {
@@ -25,14 +25,14 @@
   {
     "name": "D.A.S. Audio DR 515A",
     "category": "портали",
-    "price": 40,
+    "price": 20,
     "comment": "500 Вт, 15\", 131 dB",
     "amount": 2
   },
   {
     "name": "HH ELECTRONICS VRE-8AG2",
     "category": "портали",
-    "price": 10,
+    "price": 5,
     "comment": " 8\" + 1\", потужність (Peak @1m) - 300 Вт",
     "amount": 2
   },
@@ -40,7 +40,7 @@
     "name": "HH Electronics VRE-8AG2",
     "category": "моніторинг",
     "subCategory": "напольні монітори",
-    "price": 10,
+    "price": 5,
     "comment": " 8\" + 1\", потужність (Peak @1m) - 300 Вт",
     "amount": 2
   },
@@ -55,13 +55,22 @@
     "name": "Дротовий IEM (до 6 музикантів)",
     "category": "моніторинг",
     "subCategory": "комплект моніторингу",
-    "price": 30,
+    "price": 20,
     "comment": "Хедфонні підсилювачі + кабелі (навушники за домовленістю)." 
   },
   {
     "name": "NUX B-7PSM",
     "category": "моніторинг",     
+    "subCategory": "радіо-моніторинг",
     "price": 10,
     "comment": "Бездротова система персонального моніторингу"
+  },
+  {
+    "name": "Audio Technica ATW-3250",
+    "category": "моніторинг",
+    "subCategory": "радіо-моніторинг",
+    "price": 30,
+    "comment": "Бездротова система персонального моніторингу",
+    "amount": 4
   }
 ]
